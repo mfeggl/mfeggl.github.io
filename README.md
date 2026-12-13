@@ -1,7 +1,5 @@
 # Maximilian F. Eggl — website refresh
 
-Static GitHub Pages site. Upload the contents of this folder to the repository root. The `.nojekyll` file makes GitHub Pages serve the files directly.
-
 ## Main changes
 - New responsive dark/glass visual system
 - Updated Publications and Preprints
